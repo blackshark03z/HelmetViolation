@@ -1,0 +1,6 @@
+Flask==3.0.3
+flask-cors==5.0.1
+mysql-connector-python==8.1.0
+numpy==1.23.5
+opencv-python==4.7.0.72
+ultralytics==8.3.117
